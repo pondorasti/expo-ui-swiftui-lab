@@ -13,7 +13,7 @@
   "dependencies": {
     "@expo/ui": "55.0.1",
     "@react-navigation/native": "^7.1.28",
-    "expo": "~55.0.4",
+    "expo": "~55.0.28",
     "expo-build-properties": "~55.0.9",
     "expo-constants": "~55.0.7",
     "expo-dev-client": "~55.0.10",
